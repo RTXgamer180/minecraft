@@ -12,3 +12,27 @@ main{max-width:1160px;margin:auto;padding:0 28px}.hero{min-height:610px;padding:
 .join{padding-top:30px;padding-bottom:110px}.join-card{grid-column:2;display:grid;grid-template-columns:1fr 1fr;gap:35px;padding:35px;background:linear-gradient(120deg,#311344dd,#25101ddd);border:1px solid #c16aff38;border-radius:9px}.join-card h2{margin-top:12px}.ip-box{align-self:center;background:#10091699;border:1px solid #ffffff18;border-radius:6px;padding:22px}.ip-box strong{display:block;font:600 17px 'Space Grotesk',sans-serif;margin:12px 0 16px;overflow-wrap:anywhere}.ip-box button{width:100%;background:linear-gradient(100deg,#9438d8,#d83f72);color:white;border:0;padding:13px}.ip-box button span{margin-left:9px}.ip-box small{display:block;text-align:center;margin-top:12px}.version-note{grid-column:2;color:#8e8095;font-size:10px;line-height:1.7;margin:0}
 footer{border-top:1px solid #ffffff15;padding:27px clamp(22px,7vw,110px);display:flex;align-items:center;justify-content:space-between;gap:20px;color:#75677e;font-size:8px;letter-spacing:1px}.footer-brand{font-size:14px}footer a{color:#a99aae;text-decoration:none;font-weight:700}
 @media(max-width:720px){.topbar{height:70px}nav{display:none}.hero{padding-top:100px;min-height:570px}.hero h1{letter-spacing:-3px}.hero-foot{flex-wrap:wrap;margin-top:55px}.status-panel{padding:23px 19px}.status-grid{grid-template-columns:1fr}.status-cell,.status-cell+.status-cell{padding:16px 0;border-left:0;border-bottom:1px solid #ffffff14}.status-cell:last-child{border-bottom:0}.status-cell strong{font-size:23px}.player-row{display:block}.player-row div{margin-top:10px}.section{grid-template-columns:1fr;padding:85px 0}.section-tag{padding:0 0 18px}.feature-list{grid-column:1;grid-template-columns:1fr}.join-card{grid-column:1;grid-template-columns:1fr;padding:24px}.version-note{grid-column:1}footer{flex-wrap:wrap}footer>span{order:3;width:100%;line-height:1.7}}
+
+
+/* Main character roster */
+.roster{display:block;padding-top:45px}
+.roster-intro{max-width:660px;margin:0 0 34px 180px}
+.roster-intro h2{font:700 clamp(36px,5vw,58px)/1.02 'Space Grotesk',sans-serif;letter-spacing:-2px;margin:12px 0 16px}
+.roster-intro h2 span{background:linear-gradient(100deg,#c45bff,#ff496d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.roster-intro p{max-width:550px;color:#b9aabe;line-height:1.8;font-size:14px}
+.character-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.character-card{overflow:hidden;position:relative;display:flex;flex-direction:column;min-height:360px;background:linear-gradient(155deg,#281333eF,#160d1dcc);border:1px solid #c16aff30;border-radius:9px;transition:transform .2s ease,border-color .2s ease}
+.character-card:hover{transform:translateY(-5px);border-color:#d16aff88}
+.character-card.featured{border-color:#d45aff80;box-shadow:0 12px 45px #a32dff18}
+.character-art{height:205px;position:relative;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;background:radial-gradient(ellipse at 50% 80%,#a83cff38,transparent 58%),linear-gradient(135deg,#351342,#1b0e26)}
+.character-art:after{content:"";position:absolute;inset:auto 0 0;height:45%;background:linear-gradient(transparent,#170c20);pointer-events:none}
+.character-body{height:185px;width:auto;max-width:70%;object-fit:contain;object-position:bottom;image-rendering:pixelated;filter:drop-shadow(0 8px 18px #0008)}
+.character-head{position:absolute;top:15px;right:17px;width:48px;height:48px;image-rendering:pixelated;filter:drop-shadow(0 4px 12px #0009);z-index:2}
+.character-info{padding:19px 20px 21px;display:flex;flex-direction:column;flex:1}
+.character-role{font-size:9px;letter-spacing:1.7px;color:#d18aff;font-weight:800}
+.character-info h3{font:700 22px 'Space Grotesk',sans-serif;margin:8px 0}
+.character-info p{font-size:12px;line-height:1.7;color:#b5a7bd;margin:0 0 18px;flex:1}
+.loadout{align-self:flex-start;border:1px solid #d05cff55;background:#a33cff18;color:#e5c4ff;border-radius:3px;padding:7px 9px;font-size:9px;letter-spacing:1.1px;font-weight:800}
+.roster-note{margin:18px 0 0 180px;color:#897b91;font-size:10px;line-height:1.7}
+@media(max-width:900px){.character-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:720px){.roster{padding-top:25px}.roster-intro{margin:0 0 28px}.character-grid{grid-template-columns:1fr}.character-card{min-height:330px}.roster-note{margin:16px 0 0}}

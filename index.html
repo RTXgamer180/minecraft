@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#160b20">
+  <meta name="description" content="GodlySMP — a Minecraft Java survival server.">
+  <title>GodlySMP — Enter the Realm</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="backdrop"></div>
+  <div class="shade"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><img id="siteLogo" src="textures/logo.png" alt="" onerror="this.style.display='none'"><span>GODLY<span class="accent">SMP</span></span></a>
+    <nav><a href="#about">About</a><a href="#status">Server status</a><a href="#join">How to join</a></nav>
+    <a class="nav-join" href="#join">Join the server <span>↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="eyebrow"><span class="pulse"></span> YOUR NEXT ADVENTURE STARTS HERE</div>
+      <h1>MAKE YOUR<br><span>OWN LEGEND.</span></h1>
+      <p class="hero-copy">A world to explore. A community to build with.<br>Welcome to <b>GodlySMP</b>.</p>
+      <div class="hero-actions">
+        <a class="button primary" href="#join">PLAY NOW <span>→</span></a>
+        <a class="button secondary" href="#status">VIEW SERVER STATUS</a>
+      </div>
+      <div class="hero-foot"><span>JAVA EDITION</span><i></i><span>ALL VERSIONS*</span><i></i><span>CRACKED PLAYERS WELCOME</span></div>
+    </section>
+
+    <section class="status-panel" id="status">
+      <div class="panel-heading"><div><div class="eyebrow small">LIVE SERVER STATUS</div><h2>The realm right now</h2></div><span class="live-label"><span class="pulse"></span> LIVE CHECK</span></div>
+      <div class="status-grid">
+        <div class="status-cell"><span class="stat-label">STATUS</span><strong id="serverState" class="state">CHECKING...</strong><small id="statusDetail">Connecting to status service</small></div>
+        <div class="status-cell"><span class="stat-label">PLAYERS ONLINE</span><strong id="playerCount">— <em>/ —</em></strong><small>Players currently in-game</small></div>
+        <div class="status-cell"><span class="stat-label">JAVA VERSION</span><strong id="serverVersion">—</strong><small>Server-reported version</small></div>
+      </div>
+      <div class="player-row"><span>ONLINE PLAYERS</span><div id="playerNames">Player list appears when available.</div></div>
+      <div class="status-bottom"><span id="lastUpdated">Waiting for first update…</span><button id="refreshButton" type="button">↻ Refresh</button></div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-tag">01 / THE SERVER</div>
+      <div><h2>MORE THAN<br><span>A BLOCK GAME.</span></h2><p>Build your base, explore the world, meet other players and make your mark. GodlySMP is your place to create your own story.</p></div>
+      <div class="feature-list">
+        <article><span class="feature-icon">✦</span><div><h3>YOUR ADVENTURE</h3><p>Explore, gather resources and build something amazing.</p></div></article>
+        <article><span class="feature-icon">⌁</span><div><h3>PLAY TOGETHER</h3><p>Bring your friends and become part of the community.</p></div></article>
+        <article><span class="feature-icon">∞</span><div><h3>JAVA COMMUNITY</h3><p>Java Edition players are welcome, including cracked clients.</p></div></article>
+      </div>
+    </section>
+
+    <section class="join section" id="join">
+      <div class="section-tag">02 / GET CONNECTED</div>
+      <div class="join-card">
+        <div><div class="eyebrow small">READY WHEN YOU ARE</div><h2>YOUR WORLD<br>IS WAITING.</h2><p>Open Minecraft: Java Edition, choose Multiplayer, then add the server below.</p></div>
+        <div class="ip-box"><span>SERVER ADDRESS</span><strong id="serverAddress">Set ServerIP in config.txt</strong><button id="copyButton" type="button">COPY IP <span>⧉</span></button><small id="copyMessage">Java Edition only · Bedrock is not supported</small></div>
+      </div>
+      <p class="version-note">* “All versions” depends on the server’s version-compatibility setup (for example, ViaVersion). Bedrock Edition is not supported.</p>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home">GODLY<span class="accent">SMP</span></a><span>NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.</span><a href="#home">BACK TO TOP ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>

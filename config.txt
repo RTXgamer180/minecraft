@@ -1,0 +1,4 @@
+# GodlySMP website settings
+# Change the value after the equals sign to your Minecraft Java server address.
+# Example: ServerIP=play.example.com
+ServerIP=your-server-address.example

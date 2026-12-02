@@ -1,46 +1,26 @@
 const CONFIG_URL = "config.txt";
 let serverIP = "";
 
-
 async function loadConfig() {
   const address = document.getElementById("serverAddress");
-
   try {
-    const response = await fetch("./config.txt?v=" + Date.now(), {
-      cache: "no-store"
-    });
-
-    if (!response.ok) {
-      throw new Error("HTTP " + response.status);
-    }
-
+    const response = await fetch(CONFIG_URL + "?v=" + Date.now());
+    if (!response.ok) throw new Error("Could not load config.txt");
     const configText = await response.text();
-
-    const line = configText
-      .replace(/^\uFEFF/, "")
-      .split(/\r?\n/)
-      .find(line => /^\s*ServerIP\s*=/i.test(line));
-
-    serverIP = line
-      ? line.substring(line.indexOf("=") + 1).trim()
-      : "";
-
-    if (!serverIP) {
-      throw new Error("ServerIP missing in config.txt");
+    const match = configText.match(/^\s*ServerIP\s*=\s*(.*?)\s*$/im);
+    serverIP = match ? match[1].trim() : "";
+    if (!serverIP || serverIP === "your-server-address.example") {
+      address.textContent = "Set ServerIP in config.txt";
+      setOffline("Add your server address to config.txt");
+      return;
     }
-
     address.textContent = serverIP;
-
     await refreshStatus();
-
   } catch (error) {
-    console.error("GodlySMP config error:", error);
-
-    address.textContent = "CONFIG ERROR";
-    setOffline(error.message);
+    address.textContent = "Could not load config.txt";
+    setOffline("Check that config.txt is published with your site");
   }
 }
-
 
 function setOffline(message) {
   const state = document.getElementById("serverState");
